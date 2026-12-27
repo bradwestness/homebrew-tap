@@ -1,8 +1,9 @@
 class Terrane < Formula
   desc "Agent-first, SMT-verified systems language for WebAssembly and native AOT"
   homepage "https://terrane.westness.cc/"
-  version "0.14.0"
   license "MIT"
+
+  depends_on "z3"
 
   on_macos do
     on_arm do
@@ -21,8 +22,6 @@ class Terrane < Formula
       sha256 "1683d00659b67c7176f7744a336f774dee17bdd35ead5a2c2814a4850883bdd0"
     end
   end
-
-  depends_on "z3"
 
   def install
     %w[terrane terrane-build terrane-verify terrane-net terrane-mcp].each do |bin_name|
