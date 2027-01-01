@@ -7,19 +7,19 @@ class Terrane < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/bradwestness/terrane/releases/download/v1.2.0/terrane-native-aarch64-apple-darwin.tar.gz"
-      sha256 "db470051f93cfa14c2aa4ac2591a40512c20131ff945b09f2ac3ca7c185eceee"
+      url "https://github.com/bradwestness/terrane/releases/download/v1.2.1/terrane-native-aarch64-apple-darwin.tar.gz"
+      sha256 "16da68ba3cb02b0aa26d1f39ecd6e3b59c2582d9537c7a76b40375cae391ddf2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bradwestness/terrane/releases/download/v1.2.0/terrane-native-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "574416c6629a00b82d3452b2ae321367d61b5b5a77a80bc33a30d4b424b44fb7"
+      url "https://github.com/bradwestness/terrane/releases/download/v1.2.1/terrane-native-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "88b16be04b3dddfaeeaa3adc7fae2ccc256ed1ead2f133fa071f3e9604e723fc"
     end
     on_intel do
-      url "https://github.com/bradwestness/terrane/releases/download/v1.2.0/terrane-native-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "45e3876a6fca5404f1d27be7bbc32aa246b6996e29e6e977e8a9f6669953f5e2"
+      url "https://github.com/bradwestness/terrane/releases/download/v1.2.1/terrane-native-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "fc33b868b997b70ed43e24c714e406c5220a705e0e9b9eb74f137b2a1ff051ae"
     end
   end
 
