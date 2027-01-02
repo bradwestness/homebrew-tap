@@ -5,23 +5,23 @@ class Redstart < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/bradwestness/redstart/releases/download/v0.12.1/redstart-server-v0.12.1-aarch64-apple-darwin.tar.gz"
-      sha256 "15ff8e87b87452834f51d0f02ceeb9bb866edee6f3ed6b9fd0c5ddc8ce69591b"
+      url "https://github.com/bradwestness/redstart/releases/download/v0.13.0/redstart-server-v0.13.0-aarch64-apple-darwin.tar.gz"
+      sha256 "fc231966f1582c1ad51eeb18245fdb1de6f19e8995ee7341d4a6edb06f1fe023"
     end
     on_intel do
-      url "https://github.com/bradwestness/redstart/releases/download/v0.12.1/redstart-server-v0.12.1-x86_64-apple-darwin.tar.gz"
-      sha256 "0c3e729ca7c4c77fb001435154000d51aea824e5b8c5055ed01c7a9c2df376b5"
+      url "https://github.com/bradwestness/redstart/releases/download/v0.13.0/redstart-server-v0.13.0-x86_64-apple-darwin.tar.gz"
+      sha256 "dac7191959620d2c96ca13b98ceabe0a415c6e5b4d198e408032f433f434afdd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/bradwestness/redstart/releases/download/v0.12.1/redstart-server-v0.12.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "de12dcbd910ce58ee8c1af2f75265a52314f73f77d8304e062c7d12b830da93d"
+      url "https://github.com/bradwestness/redstart/releases/download/v0.13.0/redstart-server-v0.13.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "b16a3a4905ea2f63057c4dfb7a0c4dd010b0b8c0bcb404d776b2cd977c01a44c"
     end
     on_intel do
-      url "https://github.com/bradwestness/redstart/releases/download/v0.12.1/redstart-server-v0.12.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "86ff65171a1e32fd3a8f55f87c9b55c4e8ad4b4ee22bac84c0694c40698dd409"
+      url "https://github.com/bradwestness/redstart/releases/download/v0.13.0/redstart-server-v0.13.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "e3c62bfd0644eaab1e416aa3401fb8d26e183ef70117712b7f4b4f6ff51f9aad"
     end
   end
 
